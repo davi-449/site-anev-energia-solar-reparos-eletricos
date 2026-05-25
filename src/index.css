@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 222.2 84% 4.9%;
+    --primary: 210 100% 35%; /* #0056b3 */
+    --primary-foreground: 210 40% 98%;
+    --secondary: 142 71% 41%; /* #28a745 */
+    --secondary-foreground: 210 40% 98%;
+    --accent: 45 100% 51%; /* #ffc107 */
+    --accent-foreground: 222.2 47.4% 11.2%;
+  }
+}
+
+body {
+  @apply bg-white text-slate-900 antialiased;
+  font-family: 'Inter', sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  @apply font-bold tracking-tight;
+}
+
+.section-padding {
+  @apply py-16 md:py-24;
+}
+
+.container-custom {
+  @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+}
